@@ -8,20 +8,31 @@
             header{
                 background-color: gold;
                 color: rgb(34, 106, 150);
-                text-align:center;
+                text-align: center;
                 max-width: 800px;
                 margin: 0 auto;
                 border: 5px solid rgb(255, 217, 0);
                 padding: 16px;
            
            }
+
            main {
             background-color: rgb(255, 255, 255);
             color: rgb(38, 102, 221);
-            text-align: center;
              max-width: 800px;
              margin: 0 auto;
              padding: 16px;
+           }
+           article{
+            display: flex;
+           }
+
+            img {
+                width: 120px;
+                height: 120px;
+            }
+           .artigo-autor {
+            font-weight: bold;
            }
           </style>
     </head>
@@ -29,15 +40,66 @@
         <header> 
              <h1>Blog do Colégio Estadual São Judas Tadeu</h1>
              <p>Bem-Vindos ao blog</p>
-        </header>
-        <main>
-            <img src="imagem-blog.jpeg" alt="Logotipo do Colégio Estadual São Judas Tadeu, localizado em Quinta do Sol, Paraná. 
-            A imagem apresenta o nome da instituição em letras azuis estilizadas,
-             acompanhado pelo desenho de um sol amarelo incompleto do lado direito, tudo sobre um fundo branco.">
-            
+            </header>
+            <main>
+                <article> 
+                <img src="imagem-blog.jpeg" alt="Logotipo do Colégio Estadual São Judas Tadeu, localizado em Quinta do Sol, Paraná. 
+                A imagem apresenta o nome da insthttps://github.com/adrianlimaribeiro-ship-it/blog-col-gio.gitituição em letras azuis estilizadas,
+                acompanhado pelo desenho de um sol amarelo incompleto do lado direito, tudo sobre um fundo branco.">
+                
+            <div>
             <h2>Primeiro post</h2>
-            <p>Por:Adrian Lima Ribeiro</p>
+            <p class="artigo-autor">Por:Adrian Lima Ribeiro</p>
             <p>Aqui irei compartilhar dicas de boa convivência, curiosidades e Eventos da instituição</p>
+            <button>👍 <span>0</span> </button>
+            <button>👎 <span>0</span> </button>
+            <button>❤️ <span>0</span> </button>
+            <button>🎉 <span>0</span> </button>
+            <button>😀 <span>0</span> </button>
+            <button>😢 <span>0</span> </button>
+            <button>😡 <span>0</span> </button>
+            </div>
+            </article>
+           
+            <article>
+
+                <img src="imagem-blog.jpeg" alt="Logotipo do Colégio Estadual São Judas Tadeu, localizado em Quinta do Sol, Paraná. 
+                A imagem apresenta o nome da insthttps://github.com/adrianlimaribeiro-ship-it/blog-col-gio.gitituição em letras azuis estilizadas,
+                 acompanhado pelo desenho de um sol amarelo incompleto do lado direito, tudo sobre um fundo branco.">
+                
+            <div>
+                <h2>Segundo post</h2>
+                <p class="artigo-autor">Por:Adrian Lima Ribeiro</p>
+                <p>Colégio Estadual São judas Tadeu, aumenta 4 pontos no IDEB!!!
+                    Isto porque os alunos do nono ano e do terceiro ano do ano letivo de 2025, 
+                    realizaram a prova SAEB.
+                </p>
+                <button>👍 <span>0</span> </button>
+                <button>👎 <span>0</span> </button>
+                <button>❤️ <span>0</span> </button>
+                <button>🎉 <span>0</span> </button>
+                <button>😀 <span>0</span> </button>
+                <button>😢 <span>0</span> </button>
+                <button>😡 <span>0</span> </button>
+            </div>
+            </article>
+
         </main>
      </body>
+     <script>
+        const botoes = document.querySelectorAll("button");
+
+     botoes.forEach( function(botao){
+        Let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado(){
+               console.log("fui clicado");
+               let texto = botao.querySelector("span");
+               if (curtiu === false){
+                   texto.textContent++;
+
+               }
+        }
+    })
+     </script>
 </html>
